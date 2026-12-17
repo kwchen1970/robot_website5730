@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 540">
+  <defs>
+    <path id="ribbon" d="M-32 533C140 542 224 465 365 410C515 351 556 366 653 244C736 140 752 60 870-21L877 107C777 145 749 268 650 340C542 418 447 389 337 459C197 548 162 577-24 588Z"/>
+    <linearGradient id="glass" x1=".13" y1=".24" x2=".69" y2=".93">
+      <stop stop-color="#fff" stop-opacity=".07"/>
+      <stop offset=".37" stop-color="#d3d0f8" stop-opacity=".26"/>
+      <stop offset=".54" stop-color="#bbadeb" stop-opacity=".37"/>
+      <stop offset=".63" stop-color="#ead8ff" stop-opacity=".59"/>
+      <stop offset=".70" stop-color="#fff4f9" stop-opacity=".86"/>
+      <stop offset=".75" stop-color="#d8f9ff" stop-opacity=".84"/>
+      <stop offset=".83" stop-color="#babdf0" stop-opacity=".33"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".11"/>
+    </linearGradient>
+    <linearGradient id="rim">
+      <stop stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".27" stop-color="#e0faff" stop-opacity=".88"/>
+      <stop offset=".48" stop-color="#fff8f2"/>
+      <stop offset=".71" stop-color="#ccbef9" stop-opacity=".84"/>
+      <stop offset=".86" stop-color="#fff"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".2"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#fff" stop-opacity=".94"/>
+      <stop offset=".28" stop-color="#fff7ec" stop-opacity=".65"/>
+      <stop offset=".67" stop-color="#e7ddff" stop-opacity=".27"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="surface">
+      <use href="#ribbon" fill="white"/>
+    </mask>
+    <filter id="bloom" x="-.2" y="-.2" width="1.4" height="1.4">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+  <style>
+    .shimmer { animation: shimmer 17s ease-in-out infinite alternate; }
+    @keyframes shimmer { from { transform: translate(-46px, 32px); opacity: .42; } to { transform: translate(76px, -63px); opacity: .78; } }
+    @media (prefers-reduced-motion: reduce) { .shimmer { animation: none; } }
+  </style>
+  <path d="M-26 527C97 530 235 412 362 377C470 346 571 354 650 215C715 102 769 46 868-30L882-10C777 88 747 175 657 275C550 397 467 359 359 406C217 468 148 540-28 560Z" fill="url(#glass)" opacity=".54" stroke="url(#rim)" stroke-width="1"/>
+  <use href="#ribbon" fill="url(#glass)" stroke="url(#rim)" stroke-width="8" opacity=".47" filter="url(#bloom)"/>
+  <use href="#ribbon" fill="url(#glass)" stroke="url(#rim)" stroke-width="1.35"/>
+  <g mask="url(#surface)">
+    <path d="M-30 545C138 568 233 447 363 419C488 392 564 409 662 272C728 181 770 96 873 9" fill="none" stroke="url(#rim)" stroke-width="4" filter="url(#bloom)"/>
+    <ellipse class="shimmer" cx="573" cy="354" rx="138" ry="57" transform-origin="573 354" fill="url(#light)"/>
+  </g>
+</svg>
