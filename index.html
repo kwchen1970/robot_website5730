@@ -3,8 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>A quadruped robot | CJ: Creepy & Jittery</title>
+<title>A quadruped robot | CJ: Creepy &amp; Jittery</title>
 <link rel="stylesheet" href="./styles.css">
+<link rel="stylesheet" href="./report-content.css">
 <script src="./main.js" defer></script>
 </head>
 <body class="index">
@@ -17,26 +18,28 @@
 <main id="main" class="shell">
 <section class="hero" aria-labelledby="hero-title">
 <div class="hero-copy">
-<p class="eyebrow">A quadruped robot</p>
-<h1 id="hero-title">CJ: Creepy & Jittery</h1>
-<p class="tagline">A DIY quadreped robot.</p>
-<p class="lede">A programmable quadruped robot that combines motion, screen displays, wireless control and CADed designs into one.</p>
+<p class="eyebrow">A quadruped robot · Raspberry Pi Pico 2 W</p>
+<h1 id="hero-title">CJ: Creepy &amp; Jittery</h1>
+<p class="tagline">A DIY quadruped robot.</p>
+<p class="lede">CJ brings together programmable locomotion, expressive OLED animations, wireless gamepad control and a CAD-based mechanical design on a compact microcontroller platform.</p>
 <a class="demo-button" href="#demo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 11 7-11 7Z"/></svg> Watch Demo</a>
 </div>
-<figure class="hero-photo"><div class="arcs" aria-hidden="true"></div><img src="./assets/robots_nobackground.png" width="2048" height="1536" alt="The blue and pink Sesame quadruped robots together"></figure>
+<figure class="hero-photo"><div class="arcs" aria-hidden="true"></div><img src="./assets/robots_nobackground.png" width="2048" height="1536" alt="The blue and pink CJ quadruped robots together"></figure>
 </section>
 <div class="home-details">
 <section aria-labelledby="overview-title">
 <p class="eyebrow">Cornell ECE 4760 / 5730</p>
-<h2 id="overview-title">Meet CJ</h2><p>Inspired by the open-source Sesame robot, this project explores how gamepad input, animated faces, and shared movement commands can make a small walking robot more expressive. The project adapts the chassis for the Pico platform and implements separate leader and follower firmware.</p><p class="team">kc994 · sl2972 · yl3646</p>
+<h2 id="overview-title">Meet CJ</h2>
+<p>Inspired by the open-source Sesame robot, CJ explores how a walking robot can combine coordinated leg motion with expressive visual feedback. Each robot uses a Raspberry Pi Pico 2 W, eight independently commanded servo joints and an OLED face. Bluetooth gamepad input selects movement and special actions while the microcontroller generates PWM signals and display updates.</p>
+<p>The project includes two firmware variants, named leader and follower, and develops the software from individual-joint control to repeating movement sequences and interactive behavior.</p>
+<p class="team">kc994 · sl2972 · yl3646</p>
 <a href="./design.html">Explore the design →</a>
 </section>
 <section id="demo" aria-labelledby="demo-title">
 <h2 id="demo-title">Demonstration</h2>
-<template id="demo-player">
-<iframe class="video" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/TZh-UHuA3to" title="Sesame robot project demonstration" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
-</template>
-<p><a href="https://www.youtube.com/watch?v=TZh-UHuA3to">Watch on YouTube</a></p></section>
+<iframe class="video cj-video" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/TZh-UHuA3to" title="CJ robot project demonstration" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+<p><a href="https://www.youtube.com/watch?v=TZh-UHuA3to">Watch on YouTube</a></p>
+</section>
 </div>
 </main>
 <footer class="shell"><a href="./index.html">CJ</a><span>Cornell ECE 4760 / 5730 · Microcontrollers</span></footer>
