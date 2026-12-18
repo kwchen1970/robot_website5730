@@ -176,3 +176,46 @@ body:not(.index) {
 @media(prefers-reduced-motion:reduce) {
   .site-header::after {animation:none}
 }
+
+/* Homepage prism lighting fades fully before the edge of each layer. */
+.index::before {
+  content:"";
+  position:absolute;
+  inset:0 0 auto;
+  height:min(52rem,100vh);
+  z-index:-1;
+  pointer-events:none;
+  background:
+    radial-gradient(ellipse 36% 55% at 0% 12%,#d5c4f58a,transparent 100%),
+    radial-gradient(ellipse 24% 40% at 100% 54%,#bfe8f68a,transparent 100%),
+    radial-gradient(ellipse 30% 28% at 83% 3%,#f5dce76b,transparent 100%);
+  mask-image:linear-gradient(#000 65%,transparent);
+}
+.index .hero-photo::before {
+  content:"";
+  position:absolute;
+  inset:-5%;
+  z-index:-1;
+  pointer-events:none;
+  border-radius:50%;
+  background:
+    radial-gradient(ellipse 28% 22% at 28% 20%,#fff5dcba,transparent),
+    radial-gradient(ellipse 32% 38% at 78% 46%,#d6c3f7a6,transparent),
+    radial-gradient(ellipse 42% 28% at 38% 78%,#c6eff79c,transparent),
+    radial-gradient(ellipse 38% 33% at 68% 27%,#f8ddeaa3,transparent);
+  filter:blur(14px);
+  animation:prism-light 19s ease-in-out infinite alternate;
+}
+.index .site-header::before {
+  background:linear-gradient(110deg,#fff 3%,#d8d0f4 22%,#f4dbe9 42%,#fff 53%,#c7ebf7 73%,#eee1f6 92%);
+}
+.index .demo-button {
+  box-shadow:inset 0 1px 6px #fff9,0 6px 22px #b9a7dc4d,0 2px 12px #c5e8f03d;
+}
+@keyframes prism-light {
+  from {opacity:.6;transform:translateY(-3px)}
+  to {opacity:1;transform:translateY(4px)}
+}
+@media(prefers-reduced-motion:reduce) {
+  .index .hero-photo::before {animation:none}
+}
