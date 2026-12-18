@@ -91,7 +91,7 @@ td,th{text-align:left;border-bottom:1px solid var(--line);padding:.4rem}
 .hero h1{font-weight:380;letter-spacing:-.052em}
 .hero .lede,.tagline{color:var(--ink)}
 .hero .lede{font-size:1rem;margin-bottom:.75rem}
-.hero-photo{width:100%;max-width:510px;justify-self:center}
+.hero-photo{width:112%;max-width:590px;justify-self:center}
 .demo-button{background:linear-gradient(120deg,#fff8,#dcd5f5) padding-box,linear-gradient(115deg,#a0bbfd,#f2d6f5,#b3e9f8) border-box;border:1px solid transparent;padding-inline:1.1rem}
 .report-space{min-height:44vh}
 .permissions{max-width:45rem;min-height:44vh}
@@ -107,8 +107,15 @@ body {
     radial-gradient(ellipse at 34% 18rem,#fffdfb,transparent 42rem),
     radial-gradient(ellipse at 3% 16rem,#e4d8f5b0,transparent 32rem),
     radial-gradient(ellipse at 93% 12rem,#f5e6eea3,transparent 32rem),
-    radial-gradient(ellipse at 82% 26rem,#dcebf6d9,transparent 39rem),
+    radial-gradient(ellipse at 82% 26rem,var(--background_blue, transparent),transparent 39rem),
     linear-gradient(135deg,#edeaf2,#f7f6f9 58%,#eeedf3);
+}
+body.index {--background_blue:#dcebf6d9}
+body:not(.index) {
+  background:
+    radial-gradient(ellipse 16rem 32rem at -8rem 16rem,#e4d8f56b,transparent),
+    radial-gradient(ellipse 16rem 30rem at calc(100% + 8rem) 12rem,#eee0ed66,transparent),
+    linear-gradient(135deg,#f5f3f8,#faf9fb 58%,#f4f3f7);
 }
 .shell {width:min(1140px,92%);margin-inline:auto}
 .site-header {

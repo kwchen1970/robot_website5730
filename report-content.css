@@ -32,3 +32,13 @@ nav a[aria-current=page] { text-decoration: underline; text-underline-offset: 4p
 .cj-report .cj-figure-pair .cj-figure { margin: 0; }
 .cj-report .cj-figure-pair .cj-figure img { max-height: 480px; }
 @media (max-width: 600px) { .cj-report .cj-figure-pair { grid-template-columns: 1fr; } }
+
+.report-toc {display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;margin-bottom:1.75rem;padding-bottom:1rem;border-bottom:1px solid var(--line);font-size:.85rem}
+.cj-report {padding-top:1.5rem}
+.cj-report .report-intro {margin-bottom:1.25rem}
+.cj-report .cj-figure img {border:1px solid #dedbec;background:#fff}
+.cj-report .cj-figure a {display:block}
+.cj-report section {scroll-margin-top:1.5rem}
+
+/* Lists share the report body color, including their markers. */
+.cj-report li { color: var(--muted); }
